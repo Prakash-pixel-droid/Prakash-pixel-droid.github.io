@@ -41,9 +41,7 @@
     .hero { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; }
     .photo {
       width: 180px; height: 180px; border-radius: 50%;
-      background: var(--panel); border: 1px dashed #b7bfd0;
-      display: flex; align-items: center; justify-content: center;
-      color: var(--muted); font-size: 0.85rem; text-align: center; padding: 1rem;
+      object-fit: cover; object-position: center 35%;
       flex-shrink: 0;
     }
     .title { color: var(--accent); font-size: 1.2rem; font-weight: 600; margin: 0 0 0.75rem; }
@@ -82,7 +80,7 @@
 </nav>
 
 <section id="about" class="hero">
-  <div class="photo">Add your photo here</div>
+  <img class="photo" src="profile.jpg" alt="Ambati Prakash" width="180" height="180">
   <div>
     <h1>Ambati Prakash</h1>
     <p class="title">Quantitative Analyst</p>
